@@ -12,7 +12,8 @@
 
     "modules-center": [
         "hyprland/language", 
-        "hyprland/workspaces"
+        "hyprland/workspaces",
+        "clock"
         // "niri/language",
         // "niri/workspaces"
     ],
@@ -26,8 +27,7 @@
         // "disk",
         "pulseaudio",
         "battery",
-        "bluetooth",
-        "clock"
+        "bluetooth"
         // "network",
         // "custom/clock"
         // "custom/power"
