@@ -19,7 +19,7 @@ hl.monitor({
     output   = "",
     mode     = "preferred",
     position = "auto",
-    scale    = "1.33",
+    scale    = "1",
 })
 
 hl.monitor({
@@ -33,7 +33,7 @@ hl.monitor({
     output   = "DP-1",
     mode     = "preferred",
     position = "auto",
-    scale    = "1.5",
+    scale    = "1",
 })
 
 
@@ -461,32 +461,45 @@ hl.window_rule({
     border_color  = { colors = {"rgba(ff0014d9)", "rgba(43ff64d9)"}, angle = 90 },
 })
 
+-- hl.workspace_rule({ 
+--     workspace = "1",
+--     monitor = "HDMI-A-1",
+--     persistent = true,
+-- })
+--
+-- hl.workspace_rule({ 
+--     workspace = "9",
+--     monitor = "eDP-1",
+--     persistent = true,
+-- })
+
+-- hl.workspace_rule({ workspace = "2", monitor = "HDMI-A-1", })
+-- hl.workspace_rule({ workspace = "3", monitor = "HDMI-A-1", })
+-- hl.workspace_rule({ workspace = "4", monitor = "HDMI-A-1", })
+-- hl.workspace_rule({ workspace = "5", monitor = "HDMI-A-1", })
+-- hl.workspace_rule({ workspace = "6", monitor = "HDMI-A-1", })
+-- hl.workspace_rule({ workspace = "7", monitor = "HDMI-A-1", })
+-- hl.workspace_rule({ workspace = "8", monitor = "HDMI-A-1", })
+
 hl.workspace_rule({ 
     workspace = "1",
-    monitor = "HDMI-A-1",
+    monitor = "DP-1",
     persistent = true,
 })
 
-hl.workspace_rule({ 
-    workspace = "9",
-    monitor = "eDP-1",
-    persistent = true,
-})
-
-hl.workspace_rule({ workspace = "2", monitor = "HDMI-A-1", })
-hl.workspace_rule({ workspace = "3", monitor = "HDMI-A-1", })
-hl.workspace_rule({ workspace = "4", monitor = "HDMI-A-1", })
-hl.workspace_rule({ workspace = "5", monitor = "HDMI-A-1", })
-hl.workspace_rule({ workspace = "6", monitor = "HDMI-A-1", })
-hl.workspace_rule({ workspace = "7", monitor = "HDMI-A-1", })
-hl.workspace_rule({ workspace = "8", monitor = "HDMI-A-1", })
-
+hl.workspace_rule({ workspace = "2", monitor = "DP-1", })
+hl.workspace_rule({ workspace = "3", monitor = "DP-1", })
+hl.workspace_rule({ workspace = "4", monitor = "DP-1", })
+hl.workspace_rule({ workspace = "5", monitor = "DP-1", })
+hl.workspace_rule({ workspace = "6", monitor = "DP-1", })
+hl.workspace_rule({ workspace = "7", monitor = "DP-1", })
+hl.workspace_rule({ workspace = "8", monitor = "DP-1", })
 
 hl.workspace_rule({ 
     workspace = "s[true]",
-    gaps_out = 50,
+    gaps_out = 100,
     layout_opts = { 
-        special_scale_factor = 0.5 -- your desired scale (0.0 - 1.0)
+        special_scale_factor = 0.3 -- your desired scale (0.0 - 1.0)
     } 
 })
 
